@@ -1,0 +1,57 @@
+TRADER SENTIMENT ANALYSIS - COMPREHENSIVE REPORT
+======================================================================
+
+Analysis Date: 2026-02-04 11:33:25
+Total Trades Analyzed: 211,224
+Time Period: 2023-05-01 to 2025-05-01
+Total P&L: $10,296,958.94
+
+PERFORMANCE BY SENTIMENT ZONE:
+----------------------------------------
+                 pnl                                 size              
+               count         sum   mean      std     mean           sum
+zone                                                                   
+Extreme Fear   31364  1088910.39  34.72  1005.54  1495.39  4.690133e+07
+Extreme Greed  32421  2423251.48  74.74   805.91  9945.73  3.224507e+08
+Fear           55328  3177166.47  57.42   965.00  3218.18  1.780553e+08
+Greed          55809  2361586.57  42.32  1081.80  4649.45  2.594813e+08
+Neutral        36302  1246044.04  34.32   492.66  4674.04  1.696770e+08
+
+OPTIMAL SENTIMENT RANGES:
+----------------------------------------
+                      pnl                         size
+                     mean  count         sum      mean
+sentiment_bin                                         
+Very Low (0-20)     33.94  34055  1155812.42   1479.71
+Low (20-40)         56.13  41513  2330009.52   1556.74
+Medium (40-60)      43.83  55032  2412197.04   5207.09
+High (60-80)        37.63  57598  2167288.51   4703.20
+Very High (80-100)  96.92  23026  2231651.44  13206.71
+
+KEY INSIGHTS:
+----------------------------------------
+   • Total P&L: $10,296,958.94
+   • Win Rate: 41.1%
+   • Average Trade P&L: $48.75
+
+🎭 SENTIMENT-BASED PERFORMANCE:
+   • Best Zone: Extreme Greed ($74.74 avg)
+   • Worst Zone: Neutral ($34.32 avg)
+
+🎯 TRADING STYLE ANALYSIS:
+   • Contrarian Trades: 42.2% of all trades
+   • Trend: Trend-following dominant
+
+📈 OPTIMAL TRADING CONDITIONS:
+   • Best Sentiment Range: Very High (80-100)
+   • Worst Sentiment Range: Very Low (0-20)
+
+⚖️ RISK MANAGEMENT:
+   • Highest Volatility: Greed zone
+   • Best Risk-Adjusted: Extreme Greed zone
+
+💡 RECOMMENDATIONS:
+   1. Increase trading during Extreme Greed periods
+   2. Reduce exposure during Neutral periods
+   3. Consider contrarian strategy
+   4. Focus on sentiment range: Very High (80-100)
