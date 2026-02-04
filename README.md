@@ -7,7 +7,7 @@ Analyzes relationship between trader performance and Bitcoin Fear & Greed Index.
 2. Place files in `data/` folder:
    - `historical_data.csv` (Hyperliquid trades)
    - `fear_greed_index.csv` (Fear & Greed Index)
-3. Run: `python analyze_trader.py`
+3. Run: `python analyze_trader1.py`
 
 ## Output
 - Charts: `performance_by_sentiment.png`, `sentiment_vs_pnl.png`, `cumulative_pnl.png`, `sentiment_time_heatmap.png`
